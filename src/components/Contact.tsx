@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { motion } from '@motionone/react';
+import { motion } from 'framer-motion';
 import { MapPin, Phone, Mail, Lock, CheckCircle2 } from 'lucide-react';
 import { CARS } from '../data/mockData';
 import type { View } from '../types';

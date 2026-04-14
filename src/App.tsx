@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from '@motionone/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import type { View } from './types';
 
 // Components

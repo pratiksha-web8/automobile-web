@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { motion } from '@motionone/react';
+import { motion } from 'framer-motion';
 import { Mail, Lock } from 'lucide-react';
 
 interface LoginPageProps {

@@ -1,7 +1,7 @@
 import React from 'react';
-import { motion } from '@motionone/react';
+import { motion } from 'framer-motion';
 import { ArrowLeft, Star } from 'lucide-react';
-import { CarItem } from '../types';
+import type { CarItem } from '../types/index';
 
 interface CarDetailsModalProps {
   car: CarItem;

@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from '@motionone/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Search, Star } from 'lucide-react';
 import { CARS } from '../data/mockData';
-import { CarItem } from '../types';
+import type { CarItem } from '../types/index';
 import CarDetailsModal from './CarDetailsModal';
 
 const CarListings = () => {

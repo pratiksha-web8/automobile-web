@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from '@motionone/react';
+import { motion } from 'framer-motion';
 import { ChevronRight } from 'lucide-react';
 import type { View } from '../types';
 
